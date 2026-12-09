@@ -703,6 +703,49 @@ button {
   color: var(--text);
 }
 
+.resume-prose h2 {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin: 2.5rem 0 1.15rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.resume-prose h2:first-child {
+  margin-top: 0;
+}
+
+.resume-prose h3 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 1.75rem 0 0.2rem;
+  color: var(--text);
+}
+
+.resume-prose h3 + p {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.resume-prose h3 + p em {
+  color: var(--accent);
+  font-style: normal;
+  font-weight: 500;
+}
+
+.resume-prose ul {
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: var(--text-secondary);
+}
+
 .prose ul,
 .prose ol {
   margin: 0 0 1.5rem;
